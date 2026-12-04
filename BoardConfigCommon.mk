@@ -113,7 +113,7 @@ BOARD_CACHEIMAGE_PARTITION_SIZE := 268435456
 endif # !TARGET_IS_LEGACY
 BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
 endif # TARGET_IS_VAB
-BOARD_USERDATAIMAGE_FILE_SYSTEM_TYPE := f2fs
+#USERDATAIMAGE := f2fs
 BOARD_USES_METADATA_PARTITION := true
 
 SSI_PARTITIONS := product system system_ext
@@ -146,7 +146,7 @@ BOARD_SUPER_PARTITION_GROUPS := qti_dynamic_partitions
 BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := $(ALL_PARTITIONS)
 
 # Partitions - reserved size
--include vendor/lineage/config/BoardConfigReservedSize.mk
+-include vendor/lmodroid/config/BoardConfigReservedSize.mk
 
 # Platform
 BOARD_USES_QCOM_HARDWARE := true
